@@ -14,8 +14,11 @@ Cached assets include:
 
 This index is updated:
 
-- **Event-driven**: on pushes to `Ditto190/awesome-copilot` (via GitHub Actions webhook or workflow dispatch).
+- **Event-driven**: on pushes to `Ditto190/awesome-copilot` (via GitHub Actions workflow dispatch — see planned workflow `vendor-sync.yml`).
 - **Scheduled fallback**: periodically to catch any missed updates.
+
+> **Planned feature:** The event-driven sync workflow (`vendor-sync.yml`) is not yet implemented.
+> Once added, it will automate keeping this index current.
 
 ## Usage by Agents
 

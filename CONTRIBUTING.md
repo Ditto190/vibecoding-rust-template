@@ -1,6 +1,6 @@
 # Contributing to IC Vibe Coding Template (Rust)
 
-Thank you for your interest in contributing! This document provides guidelines for contributing to the IC Vibe Coding Template.
+Thank you for your interest in contributing! This document provides guidelines for contributing to the IC Vibe Coding Template (Rust).
 
 ---
 
@@ -55,8 +55,8 @@ This project follows a simple principle: be respectful, constructive, and collab
 
 ```bash
 # 1. Clone your fork
-git clone https://github.com/<your-username>/vibecoding-rust-template.git
-cd vibecoding-rust-template
+git clone https://github.com/<your-username>/IC-Vibe-Coding-Template-Rust.git
+cd IC-Vibe-Coding-Template-Rust
 
 # 2. Install Node dependencies
 npm install
